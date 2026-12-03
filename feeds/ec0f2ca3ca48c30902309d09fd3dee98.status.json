@@ -1,17 +1,17 @@
 {
   "status": "ok",
-  "last_success_at": "2026-12-02T08:58:22+00:00",
-  "last_checked_at": "2026-12-02T08:58:22+00:00",
-  "semantic_sha256": "1ade68f046dc47aa642b396fc4e718208c213e61c9fcc85218dbad145f476560",
+  "last_success_at": "2026-12-03T11:30:10+00:00",
+  "last_checked_at": "2026-12-03T11:30:10+00:00",
+  "semantic_sha256": "e180a7041b71f383c1256bc1fd9f15589d4504055fdf2861c01633fb610cfe50",
   "login_renewed": true,
   "automatic_refresh": true,
   "check_interval": "daily",
   "execution_environment": "github-actions",
   "trigger": "schedule",
-  "cloud_run_id": "46846240729",
+  "cloud_run_id": "47096467443",
   "semester": "2026-2027-1",
-  "source_events": 147,
-  "events": 120,
+  "source_events": 175,
+  "events": 148,
   "removed_events": 27,
   "removed_locations": {
     "线上虚拟6": 8,
@@ -20,6 +20,7 @@
     "线上虚拟2": 2
   },
   "course_counts": {
+    "军事技能": 28,
     "军事理论": 9,
     "大学英语（一）": 30,
     "美育基础": 16,
@@ -41,6 +42,6 @@
     "window_end_hour": 20
   },
   "retry_interval": "next hourly GitHub schedule inside daytime window after failure",
-  "last_changed_at": "2026-11-23T08:59:06+00:00",
-  "ics_sha256": "225d9168a879f8c5c573539340bf43259c1692962757243f63e77259802ecd75"
+  "last_changed_at": "2026-12-03T11:30:10+00:00",
+  "ics_sha256": "8d93d82df66ee2b8f9ed0dc57c7993f7ba578beb3ac979fe7105595a76b3bd85"
 }
