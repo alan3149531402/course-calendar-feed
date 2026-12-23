@@ -1,14 +1,14 @@
 {
   "status": "ok",
-  "last_success_at": "2026-12-22T03:54:35+00:00",
-  "last_checked_at": "2026-12-22T03:54:35+00:00",
-  "semantic_sha256": "611e43b6900a39f3a7596250894048fc86e3f765b75514216be8eca75c638380",
+  "last_success_at": "2026-12-23T05:56:15+00:00",
+  "last_checked_at": "2026-12-23T05:56:15+00:00",
+  "semantic_sha256": "e94af01fbf6fa437549da7ba9adeae1063159a994ce3f52596e873f02a0949e0",
   "login_renewed": true,
   "automatic_refresh": true,
   "check_interval": "daily",
   "execution_environment": "github-actions",
   "trigger": "schedule",
-  "cloud_run_id": "50967171775",
+  "cloud_run_id": "51260745762",
   "semester": "2026-2027-1",
   "source_events": 175,
   "events": 148,
@@ -42,6 +42,6 @@
     "window_end_hour": 20
   },
   "retry_interval": "next hourly GitHub schedule inside daytime window after failure",
-  "last_changed_at": "2026-12-16T08:01:58+00:00",
-  "ics_sha256": "039efa8874400ccd3c650bf3f131a6269bdf43ac27098139991f176244950288"
+  "last_changed_at": "2026-12-23T05:56:15+00:00",
+  "ics_sha256": "a1e6209fd46972aa829aa8d40f10ae8d16ce38c8660c151b737efa3d43a1f18e"
 }
